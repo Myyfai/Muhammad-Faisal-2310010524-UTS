@@ -28,4 +28,8 @@ public class ContactController {
     public ArrayList<Contact> getAllKontak() {
         return listKontak;
     }
+    
+    public java.util.List<Contact> getKontakList() {
+        return listKontak;
+    }
 }
